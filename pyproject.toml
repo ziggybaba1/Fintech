@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "transactions-service"
+version = "0.1.0"
+description = "Process large transactions"
+authors = ["Ziggybaba1 <seyiadejugbagbe@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+django = "^5.2.5"
+psycopg2-binary = "^2.9.10"
+django-environ = "^0.12.0"
+pydantic = "^2.11.7"
+celery = "^5.5.3"
+redis = "^6.4.0"
+djangorestframework = "^3.16.1"
+djangorestframework-simplejwt = "^5.5.1"
+django-cors-headers = "^4.7.0"
+django-ninja = ">=1.0,<2.0"
+email-validator = "^2.2.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
