@@ -1,5 +1,30 @@
-.venv/*
-.env
-poetry.lock
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+db.sqlite3
+staticfiles/
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+coverage/
+.yarn-cache/
+.npm-cache/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Tooling / OS
+.freebuff/
+.DS_Store

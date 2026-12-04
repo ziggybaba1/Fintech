@@ -1,0 +1,7 @@
+node_modules
+.next
+coverage
+.yarn-cache
+.npm-cache
+.env.local
+.git
